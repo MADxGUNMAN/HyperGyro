@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Adaptive launcher icon background, matches the top of the app gradient. -->
+    <color name="ic_launcher_background">#1A1A2E</color>
+
+    <color name="accent">#6C63FF</color>
+    <color name="grad_top">#1A1A2E</color>
+    <color name="grad_mid">#16213E</color>
+    <color name="grad_bottom">#0F3460</color>
+
+    <color name="on_surface">#FFFFFFFF</color>
+    <color name="on_surface_dim">#B3FFFFFF</color>
+    <color name="on_surface_faint">#80FFFFFF</color>
+
+    <color name="card_fill">#1AFFFFFF</color>
+    <color name="card_stroke">#33FFFFFF</color>
+    <color name="chip_fill">#0DFFFFFF</color>
+
+    <color name="active">#4CAF50</color>
+    <color name="active_fill">#334CAF50</color>
+    <color name="inactive">#F44336</color>
+    <color name="inactive_fill">#33F44336</color>
+
+    <color name="ring_idle">#26FFFFFF</color>
+</resources>

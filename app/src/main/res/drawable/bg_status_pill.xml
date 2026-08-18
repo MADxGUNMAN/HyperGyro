@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fill and stroke are tinted in code so one drawable covers both states. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/inactive_fill" />
+    <stroke android:width="1dp" android:color="@color/inactive" />
+    <corners android:radius="20dp" />
+</shape>
